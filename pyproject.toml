@@ -34,7 +34,7 @@ skip = "*musllinux* cp313t* cp314t* cp315t*"
 test-command = "python -m knot_floer_homology.test"
 
 [tool.cibuildwheel.macos]
-archs = "auto64"
+archs = "auto64 universal2"
 
 [tool.cibuildwheel.linux]
 archs = "native"
